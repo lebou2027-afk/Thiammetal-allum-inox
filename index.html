@@ -1,5 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8">
+<html lang="fr"><head>
+ <head>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a5c36">
+ <meta charset="utf-8">
 <title>THIAM &amp; MÉTAL – Gestion</title>
 <meta name="claude:search" content="Logiciel de gestion commerciale THIAM &amp; MÉTAL : clients, fournisseurs, vente rapide, factures, proforma, bons de commande et de livraison, devis, dépenses, rapports et paramètres d'entreprise (logo, sauvegarde JSON). Aux couleurs vert, orange et or du logo. Similaire à un ERP ou logiciel de facturation.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -450,4 +454,10 @@ addEventListener('resize',fit);$('#m').addEventListener('click',e=>{if(e.target.
 if(S.p.logoV!==2){S.p.logo='';S.p.logoV=2;S.p.c1='#0b5a26';S.p.c2='#f07020';save()}
 if(S.produits&&S.produits.length&&shortAll())save();
 render();
-</script></body></html>
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+</body></html>
